@@ -1,10 +1,8 @@
 export type Locale = "en" | "sv";
 export type Localized<T = string> = Record<Locale, T>;
 
-import agenticImg from "./assets/agentic.png";
 import ragImg from "./assets/rag_chatbot.png";
 import markovImg from "./assets/markov.png";
-import sequentialImg from "./assets/sequential.png";
 import campusImg from "./assets/campus_navigation.png";
 import healthImg from "./assets/healthcare_ai.png";
 import translationImg from "./assets/nlp_translation.png";
@@ -19,199 +17,291 @@ export const profile = {
   email: "shaikibtihaj07@gmail.com",
   github: "https://github.com/shaik-ibtihaj",
   linkedin: "https://www.linkedin.com/in/shaik-ibtihaj-7127b8381/",
-  cv: "/resume/Ibtihaj-Resume-3.2.pdf",
+  cv: "/resume/Ibtihaj%20resume%20(3).pdf",
 };
 
 export const projects = [
   {
-    id: "ai-workflow-automation",
-    title: "AI Workflow Automation Platform",
-    category: { en: "AI systems", sv: "AI-system" },
-    role: { en: "AI Systems Engineer", sv: "AI-systemingenjör" },
-    description: {
-      en: "A workflow automation engine that uses LLM orchestration and tool calling to execute multi-step business workflows with structured validation.",
-      sv: "En motor för arbetsflödesautomation som använder LLM-orkestrering och verktygsanrop för att köra affärsflöden i flera steg med strukturerad validering.",
+    "id": "enterprise-rag",
+    "title": "Document Search and Q&A Platform",
+    "category": {
+      "en": "AI & backend",
+      "sv": "AI och backend"
     },
-    contributions: {
-      en: ["Separated planning, execution, and validation", "Integrated external REST APIs for live data", "Added retries, fallbacks, and structured outputs"],
-      sv: ["Separerade planering, exekvering och validering", "Integrerade externa REST-API:er för realtidsdata", "Lade till återförsök, reservflöden och strukturerade svar"],
+    "role": {
+      "en": "Software Developer",
+      "sv": "Mjukvaruutvecklare"
     },
-    technologies: ["Python", "LLMs", "REST APIs", "OpenAI API"],
-    image: agenticImg,
+    "description": {
+      "en": "A document retrieval and question-answering service with document indexing, metadata filters, and semantic search.",
+      "sv": "En tjänst för dokumenthämtning och frågesvar med dokumentindexering, metadatafilter och semantisk sökning."
+    },
+    "contributions": {
+      "en": [
+        "Built document indexing and metadata filters",
+        "Implemented semantic search and document retrieval",
+        "Packaged question answering as a Dockerised REST service"
+      ],
+      "sv": [
+        "Byggde dokumentindexering och metadatafilter",
+        "Implementerade semantisk sökning och dokumenthämtning",
+        "Paketerade frågesvar som en REST-tjänst i Docker"
+      ]
+    },
+    "technologies": [
+      "Python",
+      "REST APIs",
+      "Docker",
+      "Semantic Search"
+    ],
+    "image": ragImg
   },
   {
-    id: "enterprise-rag",
-    title: "Production Enterprise AI Knowledge Platform (RAG)",
-    category: { en: "AI & backend", sv: "AI och backend" },
-    role: { en: "AI & Backend Engineer", sv: "AI- och backendingenjör" },
-    description: {
-      en: "A retrieval-augmented generation system that indexes enterprise documents for precise, lower-hallucination answers through semantic search.",
-      sv: "Ett RAG-system som indexerar verksamhetsdokument för precisa svar med lägre risk för hallucinationer genom semantisk sökning.",
+    "id": "probabilistic-behavior",
+    "title": "Probabilistic User Behavior Modeling (Bachelor’s Thesis)",
+    "category": {
+      "en": "Research & ML",
+      "sv": "Forskning och ML"
     },
-    contributions: {
-      en: ["Built chunking and metadata-filtering pipelines", "Implemented embeddings and semantic retrieval", "Added evaluation and a containerized REST API"],
-      sv: ["Byggde pipelines för segmentering och metadatafiltrering", "Implementerade embeddings och semantisk hämtning", "Lade till utvärdering och ett containeriserat REST-API"],
+    "role": {
+      "en": "Thesis Co-author",
+      "sv": "Medförfattare till kandidatarbete"
     },
-    technologies: ["RAG", "Vector DB", "Docker", "REST APIs"],
-    image: ragImg,
+    "description": {
+      "en": "Co-developed and compared first- and second-order Markov models using event logs from 49 controlled web application sessions.",
+      "sv": "Utvecklade och jämförde tillsammans Markovmodeller av första och andra ordningen med händelseloggar från 49 kontrollerade webbapplikationssessioner."
+    },
+    "contributions": {
+      "en": [
+        "Co-developed first- and second-order Markov models",
+        "Analyzed event logs from 49 web sessions",
+        "Evaluated predictive performance with five-fold cross-validation"
+      ],
+      "sv": [
+        "Utvecklade tillsammans Markovmodeller av första och andra ordningen",
+        "Analyserade händelseloggar från 49 webbsessioner",
+        "Utvärderade prediktionsförmågan med femfaldig korsvalidering"
+      ]
+    },
+    "technologies": [
+      "Markov Models",
+      "Model Evaluation",
+      "Cross-validation"
+    ],
+    "image": markovImg
   },
   {
-    id: "probabilistic-behavior",
-    title: "Probabilistic User Behavior Modeling (Bachelor's Thesis)",
-    category: { en: "Research & ML", sv: "Forskning och ML" },
-    role: { en: "ML Researcher & Developer", sv: "ML-forskare och utvecklare" },
-    description: {
-      en: "First- and second-order Markov models representing sequential user interaction patterns in controlled web application sessions.",
-      sv: "Markovmodeller av första och andra ordningen som representerar sekventiella användarinteraktioner i kontrollerade webbapplikationssessioner.",
+    "id": "campus360",
+    "title": "Campus360: Campus Navigation App",
+    "category": {
+      "en": "Mobile development",
+      "sv": "Mobilutveckling"
     },
-    contributions: {
-      en: ["Designed first- and second-order models", "Generated synthetic behavioral data", "Analyzed transition patterns and documented the study"],
-      sv: ["Utformade modeller av första och andra ordningen", "Genererade syntetiska beteendedata", "Analyserade övergångsmönster och dokumenterade studien"],
+    "role": {
+      "en": "Team Developer",
+      "sv": "Utvecklare i projektteam"
     },
-    technologies: ["Python", "Markov Models", "Statistics", "Data Science"],
-    image: markovImg,
-  },
-  {
-    id: "customer-churn",
-    title: "Customer Churn Prediction System",
-    category: { en: "Machine learning", sv: "Maskininlärning" },
-    role: { en: "Machine Learning Developer", sv: "Maskininlärningsutvecklare" },
-    description: {
-      en: "An end-to-end prediction pipeline for customer retention analysis, from PostgreSQL-backed data preparation to stakeholder-facing results.",
-      sv: "En komplett prediktionspipeline för kundretention, från databeredning i PostgreSQL till resultat anpassade för intressenter.",
+    "description": {
+      "en": "A campus navigation app built with a four-person team using Kotlin and Jetpack Compose.",
+      "sv": "En app för campusnavigation byggd av ett team på fyra personer med Kotlin och Jetpack Compose."
     },
-    contributions: {
-      en: ["Cleaned data and engineered predictive features", "Trained and evaluated classification models", "Presented retention signals in dashboards"],
-      sv: ["Rensade data och tog fram prediktiva variabler", "Tränade och utvärderade klassificeringsmodeller", "Presenterade retentionssignaler i dashboards"],
+    "contributions": {
+      "en": [
+        "Built campus navigation with a four-person team",
+        "Developed the app using Kotlin and Jetpack Compose",
+        "Helped document the security review"
+      ],
+      "sv": [
+        "Byggde campusnavigation i ett team på fyra personer",
+        "Utvecklade appen med Kotlin och Jetpack Compose",
+        "Bidrog till dokumentationen av säkerhetsgranskningen"
+      ]
     },
-    technologies: ["Python", "PostgreSQL", "Scikit-learn", "BI"],
-    image: sequentialImg,
-  },
-  {
-    id: "campus360",
-    title: "Campus360: Campus Management Suite",
-    category: { en: "Full-stack", sv: "Fullstack" },
-    role: { en: "Full-Stack Developer", sv: "Fullstackutvecklare" },
-    description: {
-      en: "A campus management platform that brings navigation and essential campus services into one mobile-focused environment.",
-      sv: "En plattform för campushantering som samlar navigation och centrala campustjänster i en mobilanpassad miljö.",
-    },
-    contributions: {
-      en: ["Unified essential campus services", "Designed mobile navigation flows", "Applied OWASP MASVS security auditing"],
-      sv: ["Samlade centrala campustjänster", "Utformade mobila navigationsflöden", "Genomförde säkerhetsgranskning enligt OWASP MASVS"],
-    },
-    technologies: ["Kotlin", "Android", "OWASP", "UI/UX"],
-    image: campusImg,
-  },
-  {
-    id: "health-plus",
-    title: "Health Plus Healthcare Portal",
-    category: { en: "Healthcare software", sv: "Vårdprogramvara" },
-    role: { en: "Software Engineer", sv: "Mjukvaruingenjör" },
-    description: {
-      en: "A healthcare management portal designed to simplify access to services through records, predictive analytics, and decision support.",
-      sv: "En vårdportal utformad för att förenkla åtkomst till tjänster genom journalhantering, prediktiv analys och beslutsstöd.",
-    },
-    contributions: {
-      en: ["Designed health-record management flows", "Integrated predictive analytics concepts", "Built user-centered decision-support features"],
-      sv: ["Utformade flöden för journalhantering", "Integrerade koncept för prediktiv analys", "Byggde användarcentrerade funktioner för beslutsstöd"],
-    },
-    technologies: ["Healthcare", "Analytics", "Data Science", "Web"],
-    image: healthImg,
-  },
+    "technologies": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android"
+    ],
+    "image": campusImg
+  }
 ] as const;
 
 export const experiences = [
   {
-    id: "scandvpn",
-    role: "Backend - Software Engineer",
-    organization: "ScandVPN - VPN Application",
-    location: { en: "Sweden", sv: "Sverige" },
-    start: "2026",
-    end: { en: "Present", sv: "Pågående" },
-    technologies: ["Python", "REST APIs", "PostgreSQL", "SQL"],
-    highlights: {
-      en: [
-        "Design, build, and maintain backend REST APIs for user accounts, authentication, and core application functionality.",
-        "Develop subscription and billing services for plan status, entitlements, and access.",
-        "Build VPN server APIs for availability and connectivity across the server network.",
-        "Design relational schemas and queries with reliability, performance, and privacy-conscious data handling in mind.",
-      ],
-      sv: [
-        "Utformar, bygger och förvaltar REST-API:er för användarkonton, autentisering och central applikationsfunktionalitet.",
-        "Utvecklar tjänster för abonnemang och fakturering som hanterar planstatus, behörigheter och åtkomst.",
-        "Bygger API:er för VPN-servrars tillgänglighet och anslutning i servernätverket.",
-        "Utformar relationsscheman och frågor med fokus på tillförlitlighet, prestanda och integritetsmedveten datahantering.",
-      ],
+    "id": "scandvpn",
+    "role": "Data Analyst",
+    "organization": "ScandVPN",
+    "location": {
+      "en": "Sweden",
+      "sv": "Sverige"
     },
+    "start": "2026",
+    "end": {
+      "en": "Present",
+      "sv": "Pågående"
+    },
+    "technologies": [
+      "FastAPI",
+      "PostgreSQL",
+      "SQL",
+      "Automated Testing",
+      "CI/CD"
+    ],
+    "highlights": {
+      "en": [
+        "Build FastAPI endpoints and PostgreSQL models for user accounts and subscription access.",
+        "Write SQL queries for product reporting and trace inconsistencies in KPI data.",
+        "Use automated tests and peer code review to check changes before release through CI/CD."
+      ],
+      "sv": [
+        "Bygger FastAPI-endpoints och PostgreSQL-modeller för användarkonton och abonnemangsåtkomst.",
+        "Skriver SQL-frågor för produktrapportering och spårar inkonsekvenser i KPI-data.",
+        "Använder automatiserade tester och kollegial kodgranskning inför releaser via CI/CD."
+      ]
+    }
   },
   {
-    id: "axiogreen",
-    role: "AI Engineer Intern",
-    organization: "AxioGreen - Energy & Sustainability Tech",
-    location: { en: "Sweden", sv: "Sverige" },
-    start: "2026-01",
-    end: { en: "Jul 2026", sv: "juli 2026" },
-    technologies: ["Python", "Machine Learning", "REST APIs", "SQL"],
-    highlights: {
-      en: [
-        "Developed AI features for an energy-monitoring platform covering commercial buildings and healthcare facilities.",
-        "Built forecasting and anomaly-detection solutions using historical energy, sensor, and operational data.",
-        "Exposed model predictions through Python APIs and integrated insights into existing dashboards.",
-      ],
-      sv: [
-        "Utvecklade AI-funktioner för en energiövervakningsplattform för kommersiella byggnader och vårdfastigheter.",
-        "Byggde lösningar för prognoser och avvikelsedetektering med historisk energi-, sensor- och driftdata.",
-        "Gjorde modellprediktioner tillgängliga via Python-API:er och integrerade insikter i befintliga dashboards.",
-      ],
+    "id": "datafynder",
+    "role": "AI Engineer Intern",
+    "organization": "Datafynder",
+    "location": {
+      "en": "India",
+      "sv": "Indien"
     },
-  },
-  {
-    id: "datafynder",
-    role: "Data Engineer",
-    organization: "Datafynder",
-    location: { en: "India", sv: "Indien" },
-    start: "2025-08",
-    end: { en: "Aug 2026", sv: "augusti 2026" },
-    technologies: ["Python", "SQL", "ETL/ELT", "BI & Dashboards"],
-    highlights: {
-      en: [
-        "Developed pipelines for VPN application, network, subscription, and interaction events.",
-        "Built Python and SQL ETL/ELT workflows that produced analytics-ready datasets.",
-        "Created analytical models and dashboards for reliability, performance, engagement, conversion, and retention.",
-        "Implemented data validation and pipeline monitoring to improve data quality.",
-      ],
-      sv: [
-        "Utvecklade pipelines för VPN-applikations-, nätverks-, abonnemangs- och interaktionshändelser.",
-        "Byggde ETL/ELT-flöden i Python och SQL som skapade analysklara datamängder.",
-        "Skapade analysmodeller och dashboards för tillförlitlighet, prestanda, engagemang, konvertering och retention.",
-        "Implementerade datavalidering och övervakning av pipelines för förbättrad datakvalitet.",
-      ],
+    "start": "2025-08",
+    "end": {
+      "en": "Aug 2026",
+      "sv": "augusti 2026"
     },
-  },
+    "technologies": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "ETL Pipelines",
+      "KPI Dashboards"
+    ],
+    "highlights": {
+      "en": [
+        "Developed reusable Python, Pandas, and SQL pipelines to integrate application, network, and subscription data for analysis.",
+        "Added automated validation, logging, and monitoring to data workflows and traced reporting inconsistencies.",
+        "Built dashboards to track VPN connection reliability, server performance, and subscription trends."
+      ],
+      "sv": [
+        "Utvecklade återanvändbara pipelines i Python, Pandas och SQL för att integrera applikations-, nätverks- och abonnemangsdata för analys.",
+        "Lade till automatiserad validering, loggning och övervakning av dataflöden och spårade inkonsekvenser i rapporteringen.",
+        "Byggde dashboards för VPN-anslutningars tillförlitlighet, serverprestanda och abonnemangstrender."
+      ]
+    }
+  }
 ] as const;
 
 export const education = {
-  id: "bth-exchange",
-  title: { en: "Exchange Program in Computer Science", sv: "Utbytesprogram i datavetenskap" },
-  institution: "Blekinge Institute of Technology (BTH)",
-  location: { en: "Sweden", sv: "Sverige" },
-  period: "2025–2026",
-  coursework: ["Machine Learning", "Applied Statistics", "Data Analytics", "Statistical Modeling", "Databases & SQL", "Software Engineering", "Python"],
+  "id": "bth-bachelor",
+  "title": {
+    "en": "Bachelor of Science in Computer Science, 180 ECTS",
+    "sv": "Kandidatexamen i datavetenskap, 180 hp"
+  },
+  "institution": "Blekinge Institute of Technology (BTH)",
+  "location": {
+    "en": "Sweden",
+    "sv": "Sverige"
+  },
+  "period": "Jun 2026",
+  "coursework": [
+    "Applied Generative AI (7.5 ECTS)"
+  ]
 };
 
 export const skillGroups = [
-  { id: "languages", label: { en: "Languages", sv: "Programspråk" }, items: ["Python", "TypeScript", "JavaScript", "SQL"] },
-  { id: "backend", label: { en: "Backend & APIs", sv: "Backend och API:er" }, items: ["Node.js", "FastAPI", "Flask", "REST APIs", "Microservices", "System Design"] },
-  { id: "ai", label: { en: "Applied AI & Agents", sv: "Tillämpad AI och agenter" }, items: ["LLMs", "Tool Calling", "OpenAI API", "Claude API", "Agents SDK", "MCP", "RAG", "Vector Databases", "LangChain", "AI Guardrails"] },
-  { id: "data", label: { en: "Data & ML", sv: "Data och ML" }, items: ["PostgreSQL", "ETL/ELT", "Data Pipelines", "Scikit-learn", "Pandas", "NumPy", "Forecasting", "Anomaly Detection"] },
-  { id: "frontend", label: { en: "Frontend", sv: "Frontend" }, items: ["React", "Responsive UI", "State Management"] },
-  { id: "devops", label: { en: "Cloud & DevOps", sv: "Moln och DevOps" }, items: ["Docker", "Git", "Linux", "CI/CD", "Microsoft Azure"] },
+  {
+    "id": "languages",
+    "label": {
+      "en": "Languages",
+      "sv": "Programspråk"
+    },
+    "items": [
+      "Python",
+      "SQL",
+      "Kotlin"
+    ]
+  },
+  {
+    "id": "backend",
+    "label": {
+      "en": "Software Engineering",
+      "sv": "Mjukvaruutveckling"
+    },
+    "items": [
+      "FastAPI",
+      "REST APIs",
+      "pytest",
+      "Automated Testing",
+      "Code Review"
+    ]
+  },
+  {
+    "id": "ai",
+    "label": {
+      "en": "Generative AI & Machine Learning",
+      "sv": "Generativ AI och maskininlärning"
+    },
+    "items": [
+      "Meta Llama",
+      "LLMs",
+      "Semantic Search",
+      "Document Retrieval",
+      "Question Answering",
+      "Markov Models",
+      "Model Evaluation",
+      "Cross-validation"
+    ]
+  },
+  {
+    "id": "data",
+    "label": {
+      "en": "Data Engineering & Analytics",
+      "sv": "Datateknik och analys"
+    },
+    "items": [
+      "PostgreSQL",
+      "Pandas",
+      "ETL Pipelines",
+      "Data Modelling",
+      "Data Validation",
+      "KPI Dashboards"
+    ]
+  },
+  {
+    "id": "quality",
+    "label": {
+      "en": "Troubleshooting & Documentation",
+      "sv": "Felsökning och dokumentation"
+    },
+    "items": [
+      "Logging",
+      "Monitoring",
+      "Root-cause Investigation",
+      "Technical Documentation"
+    ]
+  },
+  {
+    "id": "devops",
+    "label": {
+      "en": "Development Tools",
+      "sv": "Utvecklingsverktyg"
+    },
+    "items": [
+      "Docker",
+      "Git",
+      "Linux",
+      "CI/CD"
+    ]
+  }
 ] as const;
 
 export const research = [
   { id: "translation-comparison", title: "Comparative Analysis Of Google Translate VS GPT Translate", summary: { en: "A comparison of machine-translation quality, contextual understanding, and linguistic accuracy.", sv: "En jämförelse av maskinöversättningens kvalitet, kontextförståelse och språkliga precision." }, tags: ["NLP", "LLMs", "Translation AI"], image: translationImg, pdf: "/pdfs/google_translate_vs_gpt.pdf" },
-  { id: "probabilistic-thesis", title: "Probabilistic Modeling of User Interaction Patterns in Controlled Web Application Sessions", summary: { en: "A bachelor's thesis using first- and second-order Markov models to study transitions in web sessions.", sv: "Ett kandidatarbete som använder Markovmodeller av första och andra ordningen för att studera övergångar i webbsessioner." }, tags: ["Research", "Machine Learning", "Data Science"], image: thesisImg, pdf: "/pdfs/probabilistic_modeling_thesis.pdf" },
+  { id: "probabilistic-thesis", title: "Probabilistic Modeling of User Interaction Patterns in Controlled Web Application Sessions", summary: { en: "A co-authored bachelor’s thesis comparing first- and second-order Markov models on 49 web sessions with five-fold cross-validation.", sv: "Ett gemensamt kandidatarbete som jämför Markovmodeller av första och andra ordningen på 49 webbsessioner med femfaldig korsvalidering." }, tags: ["Research", "Machine Learning", "Data Science"], image: thesisImg, pdf: "/pdfs/probabilistic_modeling_thesis.pdf" },
   { id: "campus360-report", title: "Campus360: Mobile-Based Campus Navigation System", summary: { en: "A project report covering mobile application design, OWASP MASVS security auditing, and ethical implications.", sv: "En projektrapport om mobil applikationsdesign, säkerhetsgranskning enligt OWASP MASVS och etiska aspekter." }, tags: ["Kotlin", "Android", "Security"], image: campusImg, pdf: "/pdfs/campus360_navigation_system.pdf" },
   { id: "rag-report", title: "Chatbot with Retrieval-Augmented Generation (RAG)", summary: { en: "Development and evaluation of a chatbot using vector search, embeddings, and retrieval-enhanced generation.", sv: "Utveckling och utvärdering av en chatbot med vektorsökning, embeddings och hämtningsförstärkt generering." }, tags: ["RAG", "LLM", "Vector Database"], image: ragImg, pdf: "/pdfs/chatbot_rag.pdf" },
   { id: "cloud-scalability", title: "Advancing Cloud Scalability", summary: { en: "A report on scalable cloud architecture, container orchestration, and highly available network flows.", sv: "En rapport om skalbar molnarkitektur, containerorkestrering och nätverksflöden med hög tillgänglighet." }, tags: ["Cloud Computing", "Scalability", "Architecture"], image: cloudImg, pdf: "/pdfs/advancing_cloud_scalability.pdf" },

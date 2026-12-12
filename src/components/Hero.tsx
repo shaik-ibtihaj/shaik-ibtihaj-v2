@@ -168,8 +168,8 @@ export default function Hero({ startAnimation }: HeroProps) {
 
           {/* Download Resume */}
           <a
-            href="/resume/Ibtihaj-Resume-3.2.pdf"
-            download="Ibtihaj-Resume-3.2.pdf"
+            href="/resume/Ibtihaj%20resume%20(3).pdf"
+            download="Shaik-Ibtihajulla-Sha-Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Download Resume PDF"
